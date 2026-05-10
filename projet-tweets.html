@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Tweet Classification & Relevance Scoring — Soukeye Touré</title>
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+  <style>:root{--accent-color:#1a7a5e}body,p,li{font-family:"DM Sans",sans-serif}h1,h2,h3,h4{font-family:"DM Serif Display",serif}.sitename{font-family:"DM Serif Display",serif;font-size:1.5rem;color:var(--accent-color)!important}.badge-tech{display:inline-block;background:#e8f5f0;color:#1a7a5e;border:1px solid #c5e8da;border-radius:6px;padding:3px 12px;font-size:.8rem;margin:3px 2px;font-weight:500}.portfolio-info strong{color:#1a7a5e}</style>
+</head>
+<body class="portfolio-details-page">
+<header id="header" class="header d-flex align-items-center sticky-top">
+  <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+    <a href="index.html" class="logo d-flex align-items-center"><h1 class="sitename">ST</h1></a>
+    <nav id="navmenu" class="navmenu"><ul>
+      <li><a href="index.html#hero">Home</a></li><li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#resume">Resume</a></li><li><a href="index.html#services">Expertise</a></li>
+      <li><a href="index.html#portfolio">Projects</a></li><li><a href="index.html#contact">Contact</a></li>
+    </ul><i class="mobile-nav-toggle d-xl-none bi bi-list"></i></nav>
+  </div>
+</header>
+<main class="main">
+<div class="page-title" data-aos="fade">
+  <div class="container d-lg-flex justify-content-between align-items-center">
+    <h1 class="mb-2 mb-lg-0">Tweet Classification & Relevance Scoring</h1>
+    <nav class="breadcrumbs"><ol><li><a href="index.html">Home</a></li><li><a href="index.html#portfolio">Projects</a></li><li class="current">Tweet Analysis</li></ol></nav>
+  </div>
+</div>
+<section id="portfolio-details" class="portfolio-details section"><div class="container" data-aos="fade-up">
+<div class="portfolio-details-slider swiper init-swiper">
+<script type="application/json" class="swiper-config">{"loop":true,"speed":600,"autoplay":{"delay":5000},"slidesPerView":"auto","navigation":{"nextEl":".swiper-button-next","prevEl":".swiper-button-prev"},"pagination":{"el":".swiper-pagination","type":"bullets","clickable":true}}</script>
+<div class="swiper-wrapper align-items-center">
+<div class="swiper-slide"><img src="assets/img/portfolio/tweets.svg" alt="Tweet Classification & Relevance Scoring"></div>
+<div class="swiper-slide"><img src="assets/img/portfolio/nlp-pipeline.svg" alt="Tweet Classification & Relevance Scoring"></div>
+<div class="swiper-slide"><img src="assets/img/portfolio/dashboard.svg" alt="Tweet Classification & Relevance Scoring"></div>
+</div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="swiper-pagination"></div>
+</div>
+<div class="row justify-content-between gy-4 mt-4">
+<div class="col-lg-8" data-aos="fade-up"><div class="portfolio-description">
+<h2>Tweet Classification & Relevance Scoring</h2>
+<p>As part of the global NLP pipeline developed at TEQLAB, I built a dedicated module for tweet analysis. The objective was to identify and extract tweets containing relevant journalistic information from a massive stream of content from Senegalese and African media accounts.</p><p>The module includes tweet-specific preprocessing (hashtags, mentions, emojis, abbreviations), followed by multi-label thematic classification and a relevance scoring system. A key challenge was handling mixed French-Wolof texts, requiring adaptation of standard pre-trained models.</p><p>The results automatically fed the laboratory's media monitoring dashboards, significantly reducing manual filtering time for editorial teams. The model achieved an F1-score of 85% on the test set.</p>
+<p><strong>Technologies:</strong><br><span class="badge-tech">Python</span><span class="badge-tech">Tweepy / Twitter API</span><span class="badge-tech">Scikit-learn</span><span class="badge-tech">Transformers</span><span class="badge-tech">CamemBERT</span><span class="badge-tech">Pandas</span><span class="badge-tech">NLTK</span></p>
+</div></div>
+<div class="col-lg-3" data-aos="fade-up" data-aos-delay="100"><div class="portfolio-info"><h3>Project Info</h3><ul>
+<li><strong>Category</strong> NLP / Social Media</li>
+<li><strong>Context</strong> TEQLAB Laboratory, Thiès</li>
+<li><strong>Period</strong> 2024 – 2025</li>
+<li><strong>Note</strong> French/Wolof Twitter data</li>
+</ul></div></div>
+</div>
+</div></section>
+</main>
+<footer id="footer" class="footer accent-background"><div class="container">
+  <div class="copyright text-center"><p>© 2025 <strong class="px-1 sitename">Soukeye Touré</strong> — Data Scientist · Thiès, Senegal</p></div>
+  <div class="social-links d-flex justify-content-center"><a href="#"><i class="bi bi-linkedin"></i></a><a href="#"><i class="bi bi-github"></i></a><a href="mailto:soukeye.toure@aims-senegal.org"><i class="bi bi-envelope"></i></a></div>
+  <div class="credits">Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> · Adapted for Soukeye Touré</div>
+</div></footer>
+<a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a><div id="preloader"></div>
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/php-email-form/validate.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/vendor/typed.js/typed.umd.js"></script>
+<script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+<script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+<script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body></html>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f1923"/>
+      <stop offset="100%" style="stop-color:#1a2535"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <text x="40" y="52" fill="#fff" font-family="Arial" font-size="22" font-weight="bold">Social Media NLP Analysis</text>
+  <text x="40" y="75" fill="#78c7a0" font-family="Arial" font-size="13">Tweet Classification · Relevance Scoring · Multilingual (FR / Wolof)</text>
+  <!-- Tweet cards -->
+  <rect x="40" y="100" width="340" height="90" rx="10" fill="#1a2535" stroke="#1a7a5e" stroke-width="1"/>
+  <circle cx="68" cy="128" r="14" fill="#1a7a5e"/>
+  <text x="68" y="133" text-anchor="middle" fill="#fff" font-family="Arial" font-size="10">RFM</text>
+  <text x="90" y="122" fill="#a8e6cf" font-family="Arial" font-size="12" font-weight="bold">RFM Sénégal</text>
+  <text x="90" y="138" fill="#555" font-family="Arial" font-size="10">@RFMSenegal · 2h</text>
+  <text x="55" y="162" fill="#ddd" font-family="Arial" font-size="11">Le gouvernement annonce un plan d'investissement...</text>
+  <text x="55" y="180" fill="#556" font-family="Arial" font-size="10">#Politique #Sénégal #économie</text>
+  <rect x="320" y="130" width="50" height="18" rx="9" fill="#1a7a5e" opacity="0.8"/>
+  <text x="345" y="143" text-anchor="middle" fill="#fff" font-family="Arial" font-size="9">score: 0.91</text>
+
+  <rect x="40" y="205" width="340" height="90" rx="10" fill="#1a2535" stroke="#56ab2f" stroke-width="1"/>
+  <circle cx="68" cy="233" r="14" fill="#56ab2f" opacity="0.8"/>
+  <text x="68" y="238" text-anchor="middle" fill="#fff" font-family="Arial" font-size="10">APS</text>
+  <text x="90" y="227" fill="#a8e6cf" font-family="Arial" font-size="12" font-weight="bold">APS Sénégal</text>
+  <text x="90" y="243" fill="#555" font-family="Arial" font-size="10">@APSnews · 45min</text>
+  <text x="55" y="267" fill="#ddd" font-family="Arial" font-size="11">Ouverture du forum économique à Dakar avec...</text>
+  <text x="55" y="285" fill="#556" font-family="Arial" font-size="10">#Forum #Dakar #développement</text>
+  <rect x="320" y="235" width="50" height="18" rx="9" fill="#56ab2f" opacity="0.8"/>
+  <text x="345" y="248" text-anchor="middle" fill="#fff" font-family="Arial" font-size="9">score: 0.88</text>
+
+  <rect x="40" y="310" width="340" height="90" rx="10" fill="#1a2535" stroke="#555" stroke-width="1"/>
+  <circle cx="68" cy="338" r="14" fill="#444"/>
+  <text x="68" y="343" text-anchor="middle" fill="#fff" font-family="Arial" font-size="10">USR</text>
+  <text x="90" y="332" fill="#a8e6cf" font-family="Arial" font-size="12" font-weight="bold">User</text>
+  <text x="90" y="348" fill="#555" font-family="Arial" font-size="10">@user123 · 1h</text>
+  <text x="55" y="372" fill="#888" font-family="Arial" font-size="11">Waaw sama xarit bi dem Dakar...</text>
+  <text x="55" y="390" fill="#556" font-family="Arial" font-size="10">#Dakar</text>
+  <rect x="320" y="340" width="50" height="18" rx="9" fill="#333" opacity="0.8"/>
+  <text x="345" y="353" text-anchor="middle" fill="#999" font-family="Arial" font-size="9">score: 0.12</text>
+
+  <!-- Right side: model stats -->
+  <rect x="410" y="100" width="355" height="140" rx="10" fill="#0d1117" opacity="0.85"/>
+  <text x="430" y="128" fill="#a8e6cf" font-family="Arial" font-size="14" font-weight="bold">Model Performance</text>
+  <text x="430" y="158" fill="#78c7a0" font-family="Arial" font-size="12">Precision</text>
+  <rect x="520" y="145" width="200" height="14" rx="7" fill="#1a2535"/>
+  <rect x="520" y="145" width="174" height="14" rx="7" fill="#1a7a5e"/>
+  <text x="730" y="158" fill="#fff" font-family="Arial" font-size="12">87%</text>
+  <text x="430" y="188" fill="#78c7a0" font-family="Arial" font-size="12">Recall</text>
+  <rect x="520" y="175" width="200" height="14" rx="7" fill="#1a2535"/>
+  <rect x="520" y="175" width="166" height="14" rx="7" fill="#56ab2f"/>
+  <text x="730" y="188" fill="#fff" font-family="Arial" font-size="12">83%</text>
+  <text x="430" y="218" fill="#78c7a0" font-family="Arial" font-size="12">F1-Score</text>
+  <rect x="520" y="205" width="200" height="14" rx="7" fill="#1a2535"/>
+  <rect x="520" y="205" width="170" height="14" rx="7" fill="#1a7a5e"/>
+  <text x="730" y="218" fill="#fff" font-family="Arial" font-size="12">85%</text>
+  <!-- Word cloud area -->
+  <rect x="410" y="260" width="355" height="220" rx="10" fill="#0d1117" opacity="0.85"/>
+  <text x="430" y="288" fill="#a8e6cf" font-family="Arial" font-size="14" font-weight="bold">Top Keywords Extracted</text>
+  <text x="430" y="330" fill="#1a7a5e" font-family="Arial" font-size="22" font-weight="bold">gouvernement</text>
+  <text x="580" y="360" fill="#56ab2f" font-family="Arial" font-size="17">économie</text>
+  <text x="430" y="385" fill="#78c7a0" font-family="Arial" font-size="14">Dakar</text>
+  <text x="510" y="400" fill="#a8e6cf" font-family="Arial" font-size="12">investissement</text>
+  <text x="650" y="395" fill="#1a7a5e" font-family="Arial" font-size="15">forum</text>
+  <text x="430" y="425" fill="#56ab2f" font-family="Arial" font-size="11">développement</text>
+  <text x="570" y="440" fill="#78c7a0" font-family="Arial" font-size="13">sécurité</text>
+  <text x="680" y="430" fill="#a8e6cf" font-family="Arial" font-size="11">santé</text>
+  <text x="430" y="458" fill="#1a7a5e" font-family="Arial" font-size="10">CamemBERT · fastText · Tweepy</text>
+</svg>
